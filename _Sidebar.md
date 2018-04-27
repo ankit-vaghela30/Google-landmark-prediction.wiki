@@ -1,6 +1,6 @@
 ## **Contents**
 
-### [Home](https://github.com/dsp-uga/goucher/wiki)
+### [Home]
   * [Problem Defination]
   * [Tools Used]
 ### [Environment Setting]
