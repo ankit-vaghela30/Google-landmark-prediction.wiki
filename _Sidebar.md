@@ -1,10 +1,11 @@
 ## **Contents**
 
-### [Home]
-  * [Problem Defination]
-  * [Tools Used]
-### [Environment Setting]
-  * [Jupyter Notebook]
+### [Home](https://github.com/dsp-uga/Team-Bulldawgs/wiki#welcome-to-the-team-bulldawgs-wiki)
+  * [Problem Defination](https://github.com/dsp-uga/Team-Bulldawgs/wiki#problem-definition)
+  * [Network Models](https://github.com/dsp-uga/Team-Bulldawgs/wiki#network-models)
+  *[Basic Tools/Engine](https://github.com/dsp-uga/Team-Bulldawgs/wiki#basic-toolsengine)
+### [Environment Setting](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup)
+  * [Jupyter Notebook](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup#jupyter-notebook)
   * [Anaconda]
   * [Tensor Flow]
   * [Keras]
