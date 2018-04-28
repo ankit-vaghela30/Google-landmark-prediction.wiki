@@ -3,24 +3,24 @@
 ### [Home](https://github.com/dsp-uga/Team-Bulldawgs/wiki#welcome-to-the-team-bulldawgs-wiki)
   * [Problem Defination](https://github.com/dsp-uga/Team-Bulldawgs/wiki#problem-definition)
   * [Network Models](https://github.com/dsp-uga/Team-Bulldawgs/wiki#network-models)
-  *[Basic Tools/Engine](https://github.com/dsp-uga/Team-Bulldawgs/wiki#basic-toolsengine)
+  * [Basic Tools/Engine](https://github.com/dsp-uga/Team-Bulldawgs/wiki#basic-toolsengine)
 ### [Environment Setting](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup)
   * [Jupyter Notebook](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup#jupyter-notebook)
-  * [Anaconda]
-  * [Tensor Flow]
-  * [Keras]
-  * [Open CV Python]
-  * [Tensorflow]
-### [Data Set]
-  * [Train Data]
-  * [Test Data]
-### [Data Downloading]
-### [Pre-Processing]
-### [Network Models]
-  * [Simple Conv-Network]
-      * [Theroy]
-      * [U-NET Input]
-      * [Implementation]
-  * [ResNEt]
-### Results
-  * [Results]
+  * [Anaconda](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup#anocanda)
+  * [Tensor Flow](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup#tensorflow)
+  * [Keras](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup#keras)
+  * [Open CV Python](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup#opencv-library-for-python)
+  * [Keras](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Environment-Setup#keras)
+### [Data Set](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Data-Set)
+  * [Google Landmark Prediction Data](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Data-Set#google-landmark-prediction-data)
+  * [File Description](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Data-Set#file-description)
+### [Pre-Processing](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Pre-processing)
+  * [Tensorflow Object Detection](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Pre-processing#tensorflow-object-detection)
+  * [Numpy Array](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Pre-processing#numpy-array)
+
+### [Network Models](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Network-Models)
+  * [Simple Conv-Network](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Network-Models#simple-convolutional-network)
+  * [Residual Learning for Image Recognition](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Network-Models#residual-learning-for-image-recognition)
+### [Final Output Results](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Final-Output--Results)
+  * [Evaluation](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Final-Output--Results#evaluation)
+
