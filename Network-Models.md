@@ -8,8 +8,10 @@ The network was 4 layer deep and was running on epoch=20 . The droupout value wa
 Train/Validation accuracy was around 0.85 and results seemed to be quite promising.
 
 <p align="left">
-  <img src="https://github.com/dsp-uga/Team-Bulldawgs/blob/master/media/cnn1.png">
-   <img src="https://github.com/dsp-uga/Team-Bulldawgs/blob/master/media/cnn2.png">
+  <img src="https://github.com/dsp-uga/Team-Bulldawgs/blob/master/media/cnn1.png"> <br>
+
+
+  <br> <img src="https://github.com/dsp-uga/Team-Bulldawgs/blob/master/media/cnn2.png">
 
 </p>
 
