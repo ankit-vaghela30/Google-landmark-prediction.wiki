@@ -23,4 +23,4 @@
   * [Residual Learning for Image Recognition](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Network-Models#residual-learning-for-image-recognition)
 ### [Final Output Results](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Final-Output--Results)
   * [Evaluation](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Final-Output--Results#evaluation)
-
+### [References](https://github.com/dsp-uga/Team-Bulldawgs/wiki/References)
