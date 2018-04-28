@@ -14,6 +14,7 @@
 ### [Data Set](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Data-Set)
   * [Google Landmark Prediction Data](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Data-Set#google-landmark-prediction-data)
   * [File Description](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Data-Set#file-description)
+### Architecture(https://github.com/dsp-uga/Team-Bulldawgs/wiki/Architecture)
 ### [Pre-Processing](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Pre-processing)
   * [Tensorflow Object Detection](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Pre-processing#tensorflow-object-detection)
   * [Numpy Array](https://github.com/dsp-uga/Team-Bulldawgs/wiki/Pre-processing#numpy-array)
