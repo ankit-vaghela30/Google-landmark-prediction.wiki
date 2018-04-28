@@ -23,6 +23,7 @@ million testing images for labeling and classification.
 </p>
 
 Above image shows most popular Landmarks
+
 Aapproach was to train the landmark based on most popular classes count and then later
 (if time permits before the competition deadline) we can train less famous class and combine the
 weights into one model.
