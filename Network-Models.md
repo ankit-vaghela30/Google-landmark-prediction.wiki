@@ -4,7 +4,14 @@ While we were working on a small data, a simple convolutional network was used f
 purpose. This network was trained for some popular of classes and on a particularly targeted dataset.
 The network was 4 layer deep and was running on epoch=20 . The droupout value was set to
 0.5.
+
 Train/Validation accuracy was around 0.85 and results seemed to be quite promising.
+
+<p align="left">
+  <img src="https://github.com/dsp-uga/Team-Bulldawgs/blob/master/media/cnn1.png">
+   <img src="https://github.com/dsp-uga/Team-Bulldawgs/blob/master/media/cnn2.png">
+
+</p>
 
 ## Residual Learning for Image Recognition
 
