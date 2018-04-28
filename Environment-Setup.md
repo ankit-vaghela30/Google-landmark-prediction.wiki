@@ -62,6 +62,7 @@ To istall open CV for python run the following command
 This guide explains how to install TensorFlow on Ubuntu. Although these instructions might also work on other Linux variants, we have only tested
 
 `pip install --tensorflow` for python
+
 `pip3 install --tensorflow ` for python3
 
 To upgrade
