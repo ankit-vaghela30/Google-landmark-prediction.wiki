@@ -18,5 +18,6 @@ The Sample Submission format is
 
 Out of 1.2 million images, we trained top 0.6 million popular landmark image classes using Residual
 Learning.
-****Our Final Kaggle Rank is 134 out of 309 participants [as on 27th April 16.00] with a score of
-0.003
+
+**Our Final Kaggle Rank is 134 out of 309 participants [as on 27th April 16.00] with a score of**
+**0.003**
