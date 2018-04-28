@@ -15,10 +15,11 @@ implement on such a large dataset in a given amount of time.
 <p align="left">
   <img src="https://github.com/dsp-uga/Team-Bulldawgs/blob/master/media/goodimage.jpg">
 </p>
+Good Image for training
 <p align="left">
   <img src="https://github.com/dsp-uga/Team-Bulldawgs/blob/master/media/badimage.jpg">
 </p>
-
+Bad Image- Not much relevant Data
 ## Numpy Array
 
 The whole pipeline in our project involves a tremendous amount of images (1.2 million). Thus
